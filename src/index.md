@@ -131,9 +131,9 @@ of some examples of KDL in the wild (either v1, v2, or both):
 * Dart - [kdl-dart](https://github.com/danini-the-panini/kdl-dart)
 * Elixir - [kuddle](https://github.com/IceDragon200/kuddle)
 * Go -
+  * [gokdl2](https://github.com/njreid/gokdl2) (Friendly errors & arena allocator)
   * [gokdl](https://github.com/lunjon/gokdl)\*
   * [kdl-go](https://github.com/sblinch/kdl-go)\*
-  * [gokdl2](https://github.com/njreid/gokdl2) (Friendly errors & arena allocator)
   * [kdly](https://codeberg.org/shimeoki/kdly)\*\* (Format/comment-preserving parser)
 * Haskell -
   * [Hustle](https://github.com/fuzzypixelz/Hustle)\*
